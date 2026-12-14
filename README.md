@@ -13,6 +13,7 @@
 | [Replit Agent](https://replit.com) | AI agent building full apps inside a cloud IDE | Credit-based, $25+/mo | Any language |
 | [10Web](https://10web.io) | AI WordPress site builder with hosting | $10+/mo | WordPress |
 | [Hostinger AI](https://www.hostinger.com/website-builder) | AI site builder bundled with cheap hosting | $3+/mo | Proprietary |
+| [InstantSite](https://tryinstantsite.com/) | Creates an editable website preview for a small business from public business information, then offers hosted publishing | Free preview; $19/mo or $97/yr to publish | Proprietary |
 | [Framer AI](https://framer.com) | AI page generation inside Framer's design tool | $5+/mo | Framer |
 | [Durable](https://durable.co) | 30-second AI sites aimed at service businesses | $12+/mo | Proprietary |
 | [Base44](https://base44.com) | Prompt → app builder (acquired by Wix) | Credit-based | Proprietary |
@@ -34,3 +35,5 @@
 ---
 
 Maintained by the team at [WeInc](https://we.inc). Contributions welcome — open a PR to add a tool (criteria: generally available, generates real websites/apps from prompts, not a thin GPT wrapper).
+
+Disclosure: InstantSite is submitted by a contributor affiliated with Launch Automation, its maker. The maintainers retain editorial control over inclusion and wording.
